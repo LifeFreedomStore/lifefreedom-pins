@@ -38,6 +38,21 @@ while any(queues.values()):
         if queues[prod]:
             seq.append(queues[prod].pop(0))
 
+# a pin may carry not_before="YYYY-MM-DD" (e.g. a product whose launch pins are still running):
+# swap it with the earliest later pin of another product whose day is on or after that date
+def _day(i): return START + timedelta(days=i * DAYS // len(seq))
+for i in range(len(seq)):
+    p = seq[i]
+    nb = p.get("not_before")
+    if nb and _day(i) < date.fromisoformat(nb):
+        for j in range(i + 1, len(seq)):
+            q = seq[j]
+            if q["prod"] != p["prod"] and not q.get("not_before") and _day(j) >= date.fromisoformat(nb):
+                seq[i], seq[j] = q, p
+                break
+        else:
+            sys.exit(f"can't place {p['file']} on or after {nb} inside this batch's dates")
+
 per_day = -(-len(seq) // DAYS)
 rows, paths, seen = [], {}, {}
 for i, p in enumerate(seq):
