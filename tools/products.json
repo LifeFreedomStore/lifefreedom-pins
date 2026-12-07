@@ -122,8 +122,46 @@
       "link": "https://lifefreedomstore.etsy.com/listing/4623348423",
       "board": "Trading Journal & Tracker",
       "kw": "trading journal app, trading journal spreadsheet, forex trading journal, backtesting, google sheets, excel",
-      "notes": "OwnDesk Trader, an offline trading journal (App £39 listing 4623348423 = this link; Sheet £24 4623361018; Bundle £49 4623355339; live on Etsy 22 Nov 2026). Screens in tools/screens/owndesk are from the product preview with fictional demo data (strategy 'Example TP', 'Example account'); use only numbers and features visible there. What it does: every result in R, pips and £ side by side with n on every stat; pre-trade checklist scored against the trader's own rules; strategy health verdict (Too early, Monitor, Fix execution, Continue, Kill); Monte Carlo of the trader's own trades; journal; one-time download, works offline, no subscription; also sold as an Excel / Google Sheets journal. Never claim earnings, returns, win rates or 'profitable'; no fear or hype; say what the tool does. Launch pins are already scheduled 23 Nov to 6 Dec (pins/owndesk-launch): in the batch built on 30 Nov, give OwnDesk Trader 2 pins dated 7 Dec or later; from 14 Dec treat it as an established product. End every description with: \"A record-keeping and statistics tool, not investment advice.\"",
+      "notes": "OwnDesk Trader, an offline trading journal (App £39 listing 4623348423 = this link; Sheet £24 4623361018; Bundle £49 4623355339; live on Etsy 22 Nov 2026). Screens in tools/screens/owndesk are from the product preview with fictional demo data (strategy 'Example TP', 'Example account'); use only numbers and features visible there. What it does: every result in R, pips and £ side by side with n on every stat; pre-trade checklist scored against the trader's own rules; strategy health verdict (Too early, Monitor, Fix execution, Continue, Kill); Monte Carlo of the trader's own trades; journal; one-time download, works offline, no subscription; also sold as an Excel / Google Sheets journal. Never claim earnings, returns, win rates or 'profitable'; no fear or hype; say what the tool does. Launch pins are already scheduled 23 Nov to 6 Dec (pins/owndesk-launch): in the batch built on 30 Nov, give OwnDesk Trader 2 pins dated 7 Dec or later; from 14 Dec treat it as an established product. The Sheet and Bundle listings have their own entries (owndesk-sheet, owndesk-bundle) on the same board. End every description with: \"A record-keeping and statistics tool, not investment advice.\"",
+      "finance": true
+    },
+    "owndesk-sheet": {
+      "name": "OwnDesk Trader Sheet (trading journal spreadsheet)",
+      "live": true,
+      "link": "https://lifefreedomstore.etsy.com/listing/4623361018",
+      "board": "Trading Journal & Tracker",
+      "kw": "trading journal spreadsheet, trading journal excel, trading journal google sheets, forex trading journal, trade tracker",
+      "notes": "Same product family as 'owndesk' (OwnDesk Trader): follow every rule in its notes (demo data only, no earnings, returns, win-rate or 'profitable' claims, no hype). End every description with: \"A record-keeping and statistics tool, not investment advice.\" This is the £24 Excel / Google Sheets journal (no macros; dashboard with R, pips and money side by side, n on every line; cumulative R and equity charts; mistake tags showing what each one cost; by-strategy table). Screen: tools/screens/owndesk-sheet/dashboard.png (fictional demo data, 'Example: Trend Pullback', n = 180). Its launch pin 'Trading Journal Spreadsheet for Excel and Google Sheets' was the shop's top pin in Nov–Dec 2026 (45 impressions, 4 engagements): lead with 'trading journal spreadsheet for Excel and Google Sheets' angles.",
+      "finance": true
+    },
+    "owndesk-bundle": {
+      "name": "OwnDesk Trader Bundle (app + spreadsheet)",
+      "live": true,
+      "link": "https://lifefreedomstore.etsy.com/listing/4623355339",
+      "board": "Trading Journal & Tracker",
+      "kw": "trading journal bundle, trading journal app, trading journal spreadsheet, forex trading journal, backtesting",
+      "notes": "Same product family as 'owndesk' (OwnDesk Trader): follow every rule in its notes (demo data only, no earnings, returns, win-rate or 'profitable' claims, no hype). End every description with: \"A record-keeping and statistics tool, not investment advice.\" This is the £49 bundle: the offline OwnDesk Trader app plus the Excel / Google Sheets journal. Screens in tools/screens/owndesk-bundle: app-*.png are the app (same as tools/screens/owndesk), sheet-dashboard.png is the spreadsheet. Say both are included; one-time download, no subscription.",
       "finance": true
     }
+  },
+  "_allocation": {
+    "_why": "Set by Matt in the Etsy chat on 7 Dec 2026: no paid ads until income grows; put organic pins where Pinterest shows engagement. Data (Pinterest, 5 Nov–5 Dec 2026): 273 impressions, 6 engagements, 1 outbound click; impressions per pin by board: Trading Journal & Tracker 80/11 = 7.3, Investment Portfolio Tracker 55/14 = 3.9, Invoice Templates UK 38/24 = 1.6. Top pins: Trading Journal Spreadsheet (45 impressions, 4 engagements), Trading Journal App (20, 1), Plumbing invoice (13). Small sample: review it each time Matt says 'review stats'. Seasonal products (bookkeeping before 31 Jan, planner for January) keep a smaller share.",
+    "_rule": "The Monday builder uses these pin counts instead of the default allocation (the minimum of 2 per product does not apply here). Total is the batch size; if the batch has fewer days, scale down in proportion, keeping owndesk-* first. A board may still have at most 2 pins a day.",
+    "owndesk-sheet": 5,
+    "owndesk": 5,
+    "owndesk-bundle": 3,
+    "portfolio": 5,
+    "bookkeeping": 4,
+    "planner": 3,
+    "networth": 3,
+    "smallbiz": 2,
+    "endoflife": 2,
+    "invoices-plumber": 1,
+    "invoices-cleaning": 1,
+    "invoices-electrician": 1,
+    "invoices-builder": 1,
+    "invoices-gardener": 1,
+    "invoices-handyman": 1,
+    "invoices-sole-trader": 1
   }
 }
